@@ -69,7 +69,8 @@ El flujo de control del sistema consta de **6 estados operativos** que garantiza
 
 ### Diagrama de flujo de la máquina de estados
 
-![Diagrama de Flujo FSM Cuida-Gas](docs/diagrama_flujo_fsm.png)
+<img width="917" height="832" alt="image" src="https://github.com/user-attachments/assets/21a8ed5c-42cb-43ea-819f-bcc0ba3d5252" />
+
 
 ### Diagrama de bloques de hardware (Vivado IP Integrator)
 
@@ -85,7 +86,8 @@ Para conectar los sensores y actuadores físicos con el procesador ARM Cortex-A9
    - **Canal 2 (`9 bits` – `salidas`):** Control de los 4 buzzers pasivos (3 pisos + recepción), los LEDs indicadores del panel de administración y la señal PWM del servomotor MG996R[cite: 9, 10, 20].
 6. **`axi_gpio_2` (`4 bits` – `leds_4bits`):** Conectado a los LEDs integrados de la Zybo Z7 para monitoreo y depuración visual del estado del sistema[cite: 10].
 
-![Diagrama de Bloques Vivado](docs/block_design_vivado.png)
+<img width="814" height="469" alt="image" src="https://github.com/user-attachments/assets/1d9fb9ec-e004-4949-8fb7-22f3cd2e070a" />
+
 
 ---
 
@@ -177,13 +179,17 @@ La validación del sistema se realizó en dos fases: **simulación previa de la 
 ## Evidencias
 
 1. **Maqueta física integrada: Panel de Administración (teclado $4\times 4$ e indicadores por piso), válvula con servomotor MG996R y edificio de 3 pisos:**
-   ![Prototipo Exterior Cuida-Gas](docs/prototipo_exterior.jpg)
+  <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/e998cfe9-ec74-4cca-8b5d-9e5cf9ebe1ad" />
+
 
 2. **Hardware embebido en el módulo de administración: Tarjeta Digilent Zybo Z7 (Zynq-7000) y etapa de acondicionamiento:**
-   ![Hardware Interno Zybo Z7](docs/prototipo_interior.jpg)
+ <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/91b5e412-6783-4520-a0d2-cf5f4fb9175e" />
+
 
 3. **Distribución vertical de sensores de gas MQ-2 en los 3 niveles de la edificación a escala:**
-   ![Maqueta 3 Pisos Sensores MQ-2](docs/maqueta_pisos.jpg)
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/23dbef84-ad64-4e32-8100-6180fe926fa5" />
+
 
 4. **Diseño de hardware sintetizado en Vivado IP Integrator (`processing_system7_0`, `axi_smc` y tres bloques `axi_gpio`):**
-   ![Block Design Vivado](docs/block_design_vivado.png)
+<img width="814" height="469" alt="image" src="https://github.com/user-attachments/assets/bce7dce2-3df1-4472-9f74-3d00f32cc656" />
+
