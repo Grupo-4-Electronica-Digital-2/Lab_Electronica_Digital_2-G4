@@ -38,7 +38,13 @@ Dado que el metano posee una densidad aproximada de $0.6\text{ kg/m}^3$, tiende 
 ### Video demostrativo
 > En el siguiente enlace se presenta la demostración completa de todas las funcionalidades del prototipo, la detección por piso, la alarma en cascada y el protocolo de rearme por contraseña:
 >
-> 🔗 **[Ver video demostrativo – Cuida-Gas Residencial](https://enlace-a-tu-video.com)** *(Reemplazar con enlace de YouTube/Drive con acceso público)*
+> 
+
+https://github.com/user-attachments/assets/8b0da371-3e57-4689-8892-e3faa0e97088
+
+
+
+
 
 ---
 
